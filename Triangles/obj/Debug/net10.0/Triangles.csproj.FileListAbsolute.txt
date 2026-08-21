@@ -1,0 +1,14 @@
+C:\Users\gough\OneDrive - Queensland University of Technology\Sem_2_2026\CAB201\Week 5\T5Q8\Triangles\obj\Debug\net10.0\Triangles.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gough\OneDrive - Queensland University of Technology\Sem_2_2026\CAB201\Week 5\T5Q8\Triangles\obj\Debug\net10.0\Triangles.AssemblyInfoInputs.cache
+C:\Users\gough\OneDrive - Queensland University of Technology\Sem_2_2026\CAB201\Week 5\T5Q8\Triangles\obj\Debug\net10.0\Triangles.AssemblyInfo.cs
+C:\Users\gough\OneDrive - Queensland University of Technology\Sem_2_2026\CAB201\Week 5\T5Q8\Triangles\obj\Debug\net10.0\Triangles.csproj.CoreCompileInputs.cache
+C:\Users\gough\OneDrive - Queensland University of Technology\Sem_2_2026\CAB201\Week 5\T5Q8\Triangles\bin\Debug\net10.0\Triangles.exe
+C:\Users\gough\OneDrive - Queensland University of Technology\Sem_2_2026\CAB201\Week 5\T5Q8\Triangles\bin\Debug\net10.0\Triangles.deps.json
+C:\Users\gough\OneDrive - Queensland University of Technology\Sem_2_2026\CAB201\Week 5\T5Q8\Triangles\bin\Debug\net10.0\Triangles.runtimeconfig.json
+C:\Users\gough\OneDrive - Queensland University of Technology\Sem_2_2026\CAB201\Week 5\T5Q8\Triangles\bin\Debug\net10.0\Triangles.dll
+C:\Users\gough\OneDrive - Queensland University of Technology\Sem_2_2026\CAB201\Week 5\T5Q8\Triangles\bin\Debug\net10.0\Triangles.pdb
+C:\Users\gough\OneDrive - Queensland University of Technology\Sem_2_2026\CAB201\Week 5\T5Q8\Triangles\obj\Debug\net10.0\Triangles.dll
+C:\Users\gough\OneDrive - Queensland University of Technology\Sem_2_2026\CAB201\Week 5\T5Q8\Triangles\obj\Debug\net10.0\refint\Triangles.dll
+C:\Users\gough\OneDrive - Queensland University of Technology\Sem_2_2026\CAB201\Week 5\T5Q8\Triangles\obj\Debug\net10.0\Triangles.pdb
+C:\Users\gough\OneDrive - Queensland University of Technology\Sem_2_2026\CAB201\Week 5\T5Q8\Triangles\obj\Debug\net10.0\Triangles.genruntimeconfig.cache
+C:\Users\gough\OneDrive - Queensland University of Technology\Sem_2_2026\CAB201\Week 5\T5Q8\Triangles\obj\Debug\net10.0\ref\Triangles.dll
